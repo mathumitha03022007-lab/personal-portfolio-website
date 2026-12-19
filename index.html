@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090611">
+  <meta name="description" content="Mathumitha S — Full Stack Developer portfolio">
+  <title>Mathumitha S | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">M</span><span>MATHUMITHA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a>
+      <a href="#projects">Projects</a><a href="#certifications">Certificates</a><a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+        <p class="hello">Hello, I'm</p>
+        <h1>MATHUMITHA <span class="gradient-text">S.</span></h1>
+        <h2 class="role-line">I'm a <span id="typedRole">Full Stack Developer</span><span class="caret">|</span></h2>
+        <p class="hero-description">A Computer Science and Engineering student who enjoys turning ideas into useful, thoughtfully designed digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="resume.pdf" download>Download Resume <span>↓</span></a>
+        </div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/mathu-mitha-50021b438/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/mathumitha03022007-lab" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="mailto:mathumitha03022007@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-frame">
+          <div class="profile-placeholder" id="profilePlaceholder">
+            <span class="profile-initial">M</span>
+            <span class="photo-hint">Replace with profile photo</span>
+          </div>
+          <img id="profilePhoto" src="profile.jpg" alt="Mathumitha S profile photo" onload="this.classList.add('loaded')" onerror="this.style.display='none'">
+        </div>
+        <div class="float-card float-card-top"><span class="float-icon">✦</span><div><strong>Creative</strong><small>Problem solver</small></div></div>
+        <div class="float-card float-card-bottom"><span class="float-icon">⌘</span><div><strong>Building</strong><small>One project at a time</small></div></div>
+        <div class="visual-caption">DESIGN · DEVELOP · IMPROVE</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><p class="section-kicker">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">my journey.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal"><div class="card-symbol">✳</div><h3>Curious by nature.</h3><p>I am a pre-final year Computer Science and Engineering student with a strong interest in technology and software development. I enjoy learning new technologies, solving problems, and building innovative projects. I am passionate about improving my technical skills and applying my knowledge to real-world challenges while preparing for my future career.</p></div>
+        <div class="quick-facts reveal">
+          <div class="fact-card"><span class="fact-number">03</span><span class="fact-label">Featured projects</span></div>
+          <div class="fact-card"><span class="fact-number">2028</span><span class="fact-label">Expected graduation</span></div>
+          <div class="fact-card"><span class="fact-number">7.98</span><span class="fact-label">Current CGPA</span></div>
+          <div class="fact-card"><span class="fact-number">∞</span><span class="fact-label">Things to learn</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills I'm <span class="gradient-text">working with.</span></h2><p class="section-subtitle">My current technical toolkit — growing with every project.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card glass-card reveal"><div class="skill-icon">☕</div><h3>Java</h3><p>Programming fundamentals</p><div class="skill-track"><span style="--level:76%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-icon">⌘</div><h3>HTML</h3><p>Semantic page structure</p><div class="skill-track"><span style="--level:86%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-icon">✧</div><h3>CSS</h3><p>Responsive visual design</p><div class="skill-track"><span style="--level:82%"></span></div></article>
+        <article class="skill-card glass-card reveal"><div class="skill-icon">🐍</div><h3>Python</h3><p>Basics & scripting</p><div class="skill-track"><span style="--level:55%"></span></div></article>
+      </div>
+      <p class="skill-note">Skill bars are visual design elements, not measured proficiency scores.</p>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="section-heading reveal"><p class="section-kicker">03 / EDUCATION</p><h2>Learning with <span class="gradient-text">purpose.</span></h2></div>
+      <article class="education-card glass-card reveal"><div class="education-icon">⌂</div><div class="education-content"><span class="date-pill">2024 — 2028</span><h3>B.E. Computer Science and Engineering</h3><p class="college">Erode Sengunthar Engineering College</p><p>Building a strong foundation in computer science, programming, and software development.</p></div><div class="cgpa"><strong>7.98</strong><span>CGPA</span></div></article>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><p class="section-kicker">04 / SELECTED WORK</p><h2>Projects built to <span class="gradient-text">solve problems.</span></h2><p class="section-subtitle">A selection of academic and personal projects.</p></div>
+      <div class="projects-grid">
+        <article class="project-card glass-card reveal"><div class="project-top"><span class="project-index">PROJECT 01</span><span class="project-arrow">↗</span></div><div class="project-art art-purple"><span class="art-window"><i></i><i></i><i></i><b>PORTFOLIO</b><em>Design · Code · Create</em></span></div><h3>Personal Portfolio Website</h3><p>Developed a responsive personal portfolio website with animations to showcase profile, skills, projects, certifications, and contact details.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/mathumitha03022007-lab" target="_blank" rel="noreferrer">Explore on GitHub <span>↗</span></a></article>
+        <article class="project-card glass-card reveal"><div class="project-top"><span class="project-index">PROJECT 02</span><span class="project-arrow">↗</span></div><div class="project-art art-blue"><span class="travel-globe">◎</span><span class="route route-one"></span><span class="route route-two"></span><span class="travel-label">TRIPWISE INDIA</span></div><h3>TripWise India</h3><p>A smart travel planning platform that recommends destinations across India based on the user's budget and compares bus, train, and flight fares to find affordable travel options.</p><div class="tag-row"><span>Python</span><span>Flask</span><span>SQLite</span><span>Pandas</span><span>Chart.js</span><span>Travel APIs</span></div><span class="project-link muted-link">Smart budget-based travel recommendations</span></article>
+        <article class="project-card glass-card reveal"><div class="project-top"><span class="project-index">PROJECT 03</span><span class="project-arrow">↗</span></div><div class="project-art art-pink"><div class="medical-cross">+</div><div class="medical-lines"><i></i><i></i><i></i></div><span class="travel-label">HOSPITAL MANAGEMENT</span></div><h3>Hospital Management System</h3><p>A centralized platform to manage patient records, doctor details, appointments, and billing efficiently.</p><div class="tag-row"><span>Python</span><span>Flask</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-link muted-link">Patient and appointment management</span></article>
+      </div>
+    </section>
+
+    <section class="section certificates-section" id="certifications">
+      <div class="section-heading reveal"><p class="section-kicker">05 / EXPERIENCE & LEARNING</p><h2>Certificates & <span class="gradient-text">internships.</span></h2><p class="section-subtitle">Explore the internship certificates below and open or download each PDF.</p></div>
+      <div class="certificate-grid">
+        <article class="certificate-card glass-card reveal"><div class="certificate-icon">✦</div><span class="certificate-type">INTERNSHIP 01</span><h3>Full Stack Development</h3><p>Internship certificate</p><button class="button button-small certificate-view" data-file="internship-full-stack-1.pdf" data-title="Full Stack Development — Internship 1">View Certificate ↗</button></article>
+        <article class="certificate-card glass-card reveal"><div class="certificate-icon">⌘</div><span class="certificate-type">INTERNSHIP 02</span><h3>Full Stack Development</h3><p>Internship certificate</p><button class="button button-small certificate-view" data-file="internship-full-stack-2.pdf" data-title="Full Stack Development — Internship 2">View Certificate ↗</button></article>
+        <article class="certificate-card glass-card reveal"><div class="certificate-icon">◇</div><span class="certificate-type">INTERNSHIP 03</span><h3>Advanced Drone Technology</h3><p>Internship certificate</p><button class="button button-small certificate-view" data-file="advanced-drone-technology.pdf" data-title="Advanced Drone Technology">View Certificate ↗</button></article>
+      </div>
+      <p class="certificate-note">Select View Certificate to preview a certificate, or use the download option to save it.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel glass-card reveal"><div><p class="section-kicker">06 / LET'S CONNECT</p><h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2><p class="contact-copy">I'm interested in full stack development and data analytics, and always open to learning, collaborating, and exploring new ideas.</p></div><div class="contact-details"><a href="mailto:mathumitha03022007@gmail.com" class="contact-item"><span>✉</span><div><small>EMAIL ME</small><strong>mathumitha03022007@gmail.com</strong></div><b>↗</b></a><div class="contact-item"><span>⌖</span><div><small>LOCATION</small><strong>Tiruppur, Tamil Nadu 641687</strong></div></div><a href="https://www.linkedin.com/in/mathu-mitha-50021b438/" target="_blank" rel="noreferrer" class="contact-item"><span>in</span><div><small>CONNECT ON</small><strong>LinkedIn</strong></div><b>↗</b></a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M</span><span>MATHUMITHA<span class="brand-dot">.</span></span></a><p>Designed with curiosity & built with code.</p><span>© <span id="year"></span> Mathumitha S</span></footer>
+
+  <div class="modal" id="certificateModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="true"></div><div class="modal-panel"><div class="modal-header"><h3 id="modalTitle">Certificate</h3><button id="closeModal" class="modal-close" aria-label="Close certificate viewer">×</button></div><iframe id="certificateFrame" title="Certificate preview"></iframe><div class="modal-actions"><a id="certificateDownload" class="button button-primary" href="#" download>Download Certificate ↓</a></div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
